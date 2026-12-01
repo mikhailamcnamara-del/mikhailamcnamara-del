@@ -24,10 +24,7 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
 
 ## Studio
 
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/studio-reel-still.webp">
-  <img src="./public/studio/studio-reel.gif" alt="Mikhaila drawing on a large canvas beside changing details of her paintings" width="1000" height="416">
-</picture>
+<a href="./public/studio/studio-portrait.webp"><img src="./public/studio/studio-portrait.webp" width="600" alt="Mikhaila holding a palette knife beside a large multicolored abstract painting in her studio"></a>
 
 ### Portraits
 
@@ -44,7 +41,12 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
 </p>
 
 <details>
-  <summary>More photographs</summary>
+  <summary>Studio reel and more photos</summary>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/studio-reel-still.webp">
+  <img src="./public/studio/studio-reel.gif" alt="Mikhaila drawing on a large canvas beside changing details of her paintings" width="1000" height="416">
+</picture>
 
 <p>
   <a href="./public/studio/studio.webp"><img src="./public/studio/studio.webp" alt="Mikhaila drawing on a large canvas with black, orange, and blue forms"></a>
