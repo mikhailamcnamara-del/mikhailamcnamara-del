@@ -118,6 +118,13 @@ h2 { font-size: clamp(2.25rem, 5vw, 4.8rem); }
   border-top: 1px solid var(--line);
 }
 
+.gallery-motion {
+  display: block;
+  margin-top: 26px;
+}
+
+.gallery-motion img { display: block; width: 100%; height: auto; }
+
 .photo-grid {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));

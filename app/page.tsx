@@ -47,16 +47,16 @@ const portfolio: {
   },
   work: [
     {
-      src: "/studio/red-painting.webp",
-      alt: "Red painting with black marks, layered rectangles, and drips",
-      width: 864,
-      height: 873,
+      src: "/studio/black-relief.webp",
+      alt: "Tall black relief with ridges, raised shapes, and a folded lower edge on a gallery wall",
+      width: 1200,
+      height: 1200,
     },
     {
-      src: "/studio/silver-relief.webp",
-      alt: "Silver-toned artwork with folds and raised forms on a wooden easel",
-      width: 872,
-      height: 1550,
+      src: "/studio/coral-painting.webp",
+      alt: "Coral, pink, and copper abstract painting with a black disc and curved lines",
+      width: 1080,
+      height: 1890,
     },
   ],
   studio: [
@@ -171,6 +171,17 @@ function PhotoSection({ id, title, images }: { id: string; title: string; images
   return (
     <section className={`section photo-section photo-section-${id}`} id={id} aria-labelledby={`${id}-title`}>
       <h2 id={`${id}-title`}>{title}</h2>
+      {id === "work" && (
+        <picture className="gallery-motion">
+          <source media="(prefers-reduced-motion: reduce)" srcSet={`${basePath}/studio/gallery-motion-still.webp`} />
+          <Image
+            src={`${basePath}/studio/gallery-motion.gif`}
+            alt="Ink-black ridges and coral contours shifting around a dark disc"
+            width={920}
+            height={176}
+          />
+        </picture>
+      )}
       <div className="photo-grid">
         {images.map((image) => (
           <figure key={image.src}>

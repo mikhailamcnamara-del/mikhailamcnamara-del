@@ -6,6 +6,31 @@
 
 ## Technical work
 
+### Technical Focus
+
+```js
+const mikhaila = {
+  expertise: ["LLMs", "AI integrations", "Profit analysis", "Medspa marketing"],
+  builds: ["Marketing tools for scaling brands", "AI-assisted workflows"],
+  approach:
+    "Build the simplest tool that does the job. Use AI to reduce routine work " +
+    "and make more room for creativity.",
+  clientProjects: [
+    {
+      business: "Coaching business with declining revenue",
+      work: "AI growth architecture",
+      result: "First six-figure launch in a year",
+      timeline: "Within one month of starting the engagement",
+    },
+    {
+      business: "Medspa facing closure",
+      work: "AI-forward profit consulting",
+      result: "First seven-figure year",
+    },
+  ],
+};
+```
+
 ### Podcast audio to YouTube
 
 I helped a client add YouTube to their marketing mix without increasing their budget or adding to their production workload. I repurposed their existing podcast audio and used a customized AI editor to turn it into polished, on-brand videos.
@@ -35,9 +60,14 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
 
 ### Selected artwork
 
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/gallery-motion-still.webp">
+  <img src="./public/studio/gallery-motion.gif" width="920" loading="lazy" alt="Ink-black ridges and coral contours shifting around a dark disc">
+</picture>
+
 <p>
-  <a href="./public/studio/red-painting.webp"><img src="./public/studio/red-painting.webp" width="60%" alt="Red painting with black marks, layered rectangles, and drips"></a>
-  <a href="./public/studio/silver-relief.webp"><img src="./public/studio/silver-relief.webp" width="34%" alt="Silver-toned artwork with folds and raised forms on a wooden easel"></a>
+  <a href="./public/studio/black-relief.webp"><img src="./public/studio/black-relief.webp" width="58%" alt="Tall black relief with ridges, raised shapes, and a folded lower edge on a gallery wall"></a>
+  <a href="./public/studio/coral-painting.webp"><img src="./public/studio/coral-painting.webp" width="33%" alt="Coral, pink, and copper abstract painting with a black disc and curved lines"></a>
 </p>
 
 <details>
