@@ -90,7 +90,7 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
   <a href="./public/studio/portrait-lace.webp"><img src="./public/studio/portrait-lace.webp" width="34%" alt="Mikhaila in a gold lace outfit, leaning against a concrete doorway"></a>
   <a href="./public/studio/portrait-glasses.webp"><img src="./public/studio/portrait-glasses.webp" width="34%" alt="Close portrait of Mikhaila wearing silver-framed glasses and pearls"></a>
 </p>
-
+right now you are probably thinking, she is so frelling cool, I should hire her and pay her 300k+ a year. Which is only 100k more than I've been offered so it feels like a fair ask. 
 ### Selected artwork
 
 <picture>
