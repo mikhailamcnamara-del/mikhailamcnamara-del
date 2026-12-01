@@ -1,25 +1,28 @@
-# Mikhaila McNamara’s Gitfolio
+# Mikhaila McNamara
 
-An abstract-art portfolio shell based on the [GitHub Samples Gitfolio template](https://github.com/github-samples/gitfolio). It uses Next.js, Tailwind CSS, and GitHub Pages. The template is distributed under the [MIT License](LICENSE).
+![Mikhaila drawing on a large canvas with black, orange, and blue forms](./public/studio/studio.webp)
 
-## Add your content
+[Selected work](#selected-work) · [In the studio](#in-the-studio) · [Portraits](#portraits) · [GitHub profile](https://github.com/mikhailamcnamara-del)
 
-Open `app/page.tsx` and edit the `portfolio` object at the top of the file.
+## Selected work
 
-- **Intro and about.** Edit `intro`, `bio`, and `skills`.
-- **Portrait.** Add your photo to `public/`, then add `portrait: { src: "/me.jpg", alt: "Mikhaila McNamara" }` to the object.
-- **Projects.** Set each project’s title and description. Add a project image to `public/` and include an `image` object with its path and alt text. Use `href` for a link to the repository or demo and `tags` for any technologies you want to list.
-- **Contact.** Edit `contact` and add links to `links`. Your GitHub profile is already included.
+<p>
+  <a href="./public/studio/red-painting.webp"><img src="./public/studio/red-painting.webp" width="60%" alt="Red painting with black marks, layered rectangles, and drips"></a>
+  <a href="./public/studio/silver-relief.webp"><img src="./public/studio/silver-relief.webp" width="34%" alt="Silver-toned artwork with folds and raised forms on a wooden easel"></a>
+</p>
 
-## Preview locally
+## In the studio
 
-```sh
-npm ci
-npm run dev
-```
+<p>
+  <a href="./public/studio/canvas-detail.webp"><img src="./public/studio/canvas-detail.webp" width="48%" alt="Close view of a canvas with black lines over copper and green"></a>
+  <a href="./public/studio/painting-process.webp"><img src="./public/studio/painting-process.webp" width="48%" alt="A hand making pink marks on a painting with copper and green areas"></a>
+</p>
 
-Open `http://localhost:3000` to preview. Run `npm run build` to create a static export in `out/`.
+## Portraits
 
-## Publish with GitHub Pages
+<p>
+  <a href="./public/studio/red-portrait.webp"><img src="./public/studio/red-portrait.webp" width="59%" alt="Mikhaila in a red hood in front of a red wall"></a>
+  <a href="./public/studio/portrait.webp"><img src="./public/studio/portrait.webp" width="37%" alt="Mikhaila looking over her shoulder against a dark backdrop"></a>
+</p>
 
-In the GitHub repository, open **Settings → Pages** and choose **GitHub Actions** as the source. Then run **Deploy Next.js site to Pages** from the Actions tab, or push an update to `main`. The workflow uses the Pages base path for the repository and its media files.
+[Edit this portfolio](docs/editing.md)

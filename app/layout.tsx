@@ -10,11 +10,9 @@ const bodyFont = localFont({
 });
 
 const displayFont = localFont({
-  src: [
-    { path: "../public/fonts/fraunces.woff2", weight: "400 700", style: "normal" },
-    { path: "../public/fonts/fraunces-italic.woff2", weight: "400 700", style: "italic" },
-  ],
+  src: "../public/fonts/fraunces.woff2",
   variable: "--font-display",
+  weight: "400 700",
   display: "swap",
 });
 
