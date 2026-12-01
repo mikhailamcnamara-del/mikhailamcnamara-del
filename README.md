@@ -2,7 +2,7 @@
 
 10-year medspa marketing consultant turned AI growth architect for 7-figure premium brands. Classical fine art training + a neurodivergent obsession with AI = brands that look expensive and are profitable.
 
-[Technical work](#technical-work) · [Studio](#studio) · [Portraits](#portraits) · [GitHub profile](https://github.com/mikhailamcnamara-del)
+[Technical work](#technical-work) · [Studio](#studio) · [Portraits](#portraits) · [Contact](#contact) · [GitHub profile](https://github.com/mikhailamcnamara-del)
 
 ## Technical work
 
@@ -51,6 +51,13 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
 
 <a href="./public/studio/studio-portrait.webp"><img src="./public/studio/studio-portrait.webp" width="600" alt="Mikhaila holding a palette knife beside a large multicolored abstract painting in her studio"></a>
 
+<a href="#selected-artwork">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/early-web-collage-still.webp">
+    <img src="./public/studio/early-web-collage.gif" width="920" loading="lazy" alt="View selected artwork. A pixel portal, a flickering CRT, and a white horse animate across a starfield.">
+  </picture>
+</a>
+
 ### Portraits
 
 <p>
@@ -66,8 +73,9 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
 </picture>
 
 <p>
-  <a href="./public/studio/black-relief.webp"><img src="./public/studio/black-relief.webp" width="58%" alt="Tall black relief with ridges, raised shapes, and a folded lower edge on a gallery wall"></a>
-  <a href="./public/studio/coral-painting.webp"><img src="./public/studio/coral-painting.webp" width="33%" alt="Coral, pink, and copper abstract painting with a black disc and curved lines"></a>
+  <a href="./public/studio/black-relief.webp"><img src="./public/studio/black-relief.webp" width="39%" alt="Tall black relief with ridges, raised shapes, and a folded lower edge on a gallery wall"></a>
+  <a href="./public/studio/multicolor-canvas.webp"><img src="./public/studio/multicolor-canvas.webp" width="30%" alt="Multicolored abstract painting with a large circular form on a textured white canvas"></a>
+  <a href="./public/studio/striped-canvas.webp"><img src="./public/studio/striped-canvas.webp" width="26%" alt="Large abstract canvas with dark teal and purple forms, copper stripes, and red accents"></a>
 </p>
 
 <details>
@@ -92,4 +100,20 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
 
 </details>
 
-[Back to top](#mikhaila-mcnamara) · [Edit this portfolio](docs/editing.md)
+## Contact
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/starry-bonsai-still.webp">
+  <img src="./public/studio/starry-bonsai.gif" width="352" height="236" alt="Pixel-art pavilion and bonsai trees on a floating rock island against a starfield">
+</picture>
+
+<a href="mailto:mikhailamcnamara@gmail.com">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/email-me-still.webp">
+    <img src="./public/studio/email-me.gif" width="150" alt="Email me at mikhailamcnamara@gmail.com">
+  </picture>
+</a>
+
+[mikhailamcnamara@gmail.com](mailto:mikhailamcnamara@gmail.com)
+
+[Back to top](#mikhaila-mcnamara) · [GIF credits](docs/gif-credits.md) · [Edit this portfolio](docs/editing.md)

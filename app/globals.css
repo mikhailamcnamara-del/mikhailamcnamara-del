@@ -134,8 +134,8 @@ h2 { font-size: clamp(2.25rem, 5vw, 4.8rem); }
 }
 
 .photo-grid figure { grid-column: span 6; }
-.photo-section-work figure:nth-child(odd) { grid-column: span 8; }
-.photo-section-work figure:nth-child(even) { grid-column: span 4; margin-top: clamp(0px, 3.8vw, 56px); }
+.photo-section-work .photo-grid { grid-template-columns: minmax(0, 1fr) minmax(0, .76fr) minmax(0, .67fr); }
+.photo-section-work figure { grid-column: auto; }
 
 .project, .about {
   display: grid;
@@ -186,7 +186,7 @@ h2 { font-size: clamp(2.25rem, 5vw, 4.8rem); }
   h1 { font-size: clamp(2.92rem, 10.4vw, 5.2rem); }
   .hero-spread { grid-template-columns: minmax(0, 1fr); }
   .cover-detail { width: min(48%, 245px); margin: -7% 0 0 auto; border: 5px solid var(--paper); z-index: 1; padding: 0; }
-  .photo-grid, .project, .about { grid-template-columns: minmax(0, 1fr); }
+  .photo-grid, .photo-section-work .photo-grid, .project, .about { grid-template-columns: minmax(0, 1fr); }
   .photo-grid figure:nth-child(n) { grid-column: auto; margin-top: 0; }
 }
 

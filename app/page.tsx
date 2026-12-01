@@ -53,10 +53,16 @@ const portfolio: {
       height: 1200,
     },
     {
-      src: "/studio/coral-painting.webp",
-      alt: "Coral, pink, and copper abstract painting with a black disc and curved lines",
-      width: 1080,
-      height: 1890,
+      src: "/studio/multicolor-canvas.webp",
+      alt: "Multicolored abstract painting with a large circular form on a textured white canvas",
+      width: 1126,
+      height: 1480,
+    },
+    {
+      src: "/studio/striped-canvas.webp",
+      alt: "Large abstract canvas with dark teal and purple forms, copper stripes, and red accents",
+      width: 1280,
+      height: 1920,
     },
   ],
   studio: [
@@ -81,7 +87,10 @@ const portfolio: {
   },
   bio: "",
   projects: [],
-  links: [{ label: "GitHub profile", href: github }],
+  links: [
+    { label: "mikhailamcnamara@gmail.com", href: "mailto:mikhailamcnamara@gmail.com" },
+    { label: "GitHub profile", href: github },
+  ],
 };
 
 const repository = `${github}/gitfolio#readme`;
