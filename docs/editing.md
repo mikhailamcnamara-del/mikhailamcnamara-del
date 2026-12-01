@@ -2,7 +2,7 @@
 
 The root [README](../README.md) is the portfolio visitors see on GitHub. Edit it on GitHub to update the text or feature images. Add images under `public/studio/`, then embed them in the README with relative paths and descriptive alt text.
 
-The README uses [section links and picture elements](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) and a [collapsible gallery](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections). The podcast workflow has wide and compact images in `public/studio/`. The studio reel uses `public/studio/studio-reel.gif`, with `public/studio/studio-reel-still.webp` for visitors who prefer reduced motion.
+The README uses [section links and picture elements](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) and a [collapsible gallery](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/organizing-information-with-collapsed-sections). The podcast workflow uses `public/studio/podcast-workflow-studio.webp`. The studio reel uses `public/studio/studio-reel.gif`, with `public/studio/studio-reel-still.webp` for visitors who prefer reduced motion.
 
 The [gallery animation source](../scripts/generate-art-motion.mjs) draws the contours and exports a GIF and a reduced-motion still. Regenerate both with `node scripts/generate-art-motion.mjs` using Node.js, FFmpeg with the `librsvg` decoder, and ImageMagick 7.
 
