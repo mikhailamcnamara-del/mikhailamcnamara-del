@@ -62,11 +62,10 @@ const mikhaila = {
 
 I helped a client add YouTube to their marketing mix without increasing their budget or adding to their production workload. I repurposed their existing podcast audio and used a customized AI editor to turn it into polished, on-brand videos. The expanded multichannel marketing efforts and quality visuals lifted her launch from 20k to 100k+
 
-```mermaid
-flowchart TD
-    Audio["Existing podcast audio"] --> Editor["Customized AI editor"]
-    Editor --> Video["On-brand YouTube videos"]
-```
+<picture>
+  <source media="(max-width: 600px)" srcset="./public/studio/podcast-workflow-compact.webp">
+  <img src="./public/studio/podcast-workflow.webp" width="1440" alt="Existing podcast audio goes through a customized AI editor and becomes on-brand YouTube videos.">
+</picture>
 
 ### Gitfolio
 
