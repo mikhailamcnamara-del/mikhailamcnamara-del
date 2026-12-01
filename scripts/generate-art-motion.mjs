@@ -25,7 +25,7 @@ function contour(cx, cy, rx, ry, bend) {
 }
 
 function draw(frame) {
-  const phase = frame / (frameCount - 1) * 2 * Math.PI;
+  const phase = frame / frameCount * 2 * Math.PI;
   const wave = Math.sin(phase);
   const swell = 1 - Math.cos(phase);
   const darkForm = contour(174 + 17 * wave, 108, 221, 119, .66 + wave * .38);
@@ -89,7 +89,7 @@ try {
 
   const reel = join(scratch, "gallery-motion.gif");
   const still = join(scratch, "gallery-motion-still.webp");
-  execFileSync("magick", ["-delay", String(delay), ...frames, "-strip", "+dither", "-colors", "96", "-layers", "Optimize", "-loop", "1", reel]);
+  execFileSync("magick", ["-delay", String(delay), ...frames, "-strip", "+dither", "-colors", "96", "-layers", "Optimize", "-loop", "0", reel]);
   execFileSync("magick", [frames[0], "-strip", "-quality", "94", still]);
 
   copyFileSync(reel, join(output, "gallery-motion.gif"));

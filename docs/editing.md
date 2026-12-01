@@ -6,6 +6,8 @@ The README uses [section links and a picture element](https://docs.github.com/en
 
 The [gallery animation source](../scripts/generate-art-motion.mjs) draws the contours and exports a GIF and a reduced-motion still. Regenerate both with `node scripts/generate-art-motion.mjs` using Node.js, FFmpeg with the `librsvg` decoder, and ImageMagick 7.
 
+Regenerate the five [header animations](../scripts/generate-header-gifs.py) and their stills with `python scripts/generate-header-gifs.py` using Python and Pillow.
+
 The optional website uses the [GitHub Samples Gitfolio template](https://github.com/github-samples/gitfolio) with Next.js and Tailwind CSS. Its artwork and copy are set in the `portfolio` object in [app/page.tsx](../app/page.tsx). Use a path relative to `public/` with a leading slash, such as `/studio/painting.webp`. You can give each image its width and height to preserve its proportions while it loads.
 
 ## Preview locally

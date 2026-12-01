@@ -67,6 +67,12 @@ const portfolio: {
   ],
   studio: [
     {
+      src: "/studio/studio-at-canvas.webp",
+      alt: "Mikhaila sitting on the studio floor and drawing on a large abstract canvas with copper stripes and deep teal forms",
+      width: 1156,
+      height: 1735,
+    },
+    {
       src: "/studio/canvas-detail.webp",
       alt: "Close view of a canvas with black lines over copper and green",
       width: 1750,

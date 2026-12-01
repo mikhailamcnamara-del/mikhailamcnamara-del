@@ -1,6 +1,33 @@
-# Mikhaila McNamara
+# Mikhaila McNamara <img src="./public/studio/red-figure.png" width="15" height="46" alt="">
 
 10-year medspa marketing consultant turned AI growth architect for 7-figure premium brands. Classical fine art training + a neurodivergent obsession with AI = brands that look expensive and are profitable.
+
+<p>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/violet-shard-still.webp">
+    <img src="./public/studio/violet-shard.gif" width="27" alt="">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/glass-orb-still.webp">
+    <img src="./public/studio/glass-orb.gif" width="30" alt="">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/amber-starship-still.webp">
+    <img src="./public/studio/amber-starship.gif" width="31" alt="">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/thorn-skull-still.webp">
+    <img src="./public/studio/thorn-skull.gif" width="35" alt="">
+  </picture>
+  &nbsp;
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./public/studio/scarlet-eye-still.webp">
+    <img src="./public/studio/scarlet-eye.gif" width="29" alt="">
+  </picture>
+</p>
 
 [Technical work](#technical-work) · [Studio](#studio) · [Portraits](#portraits) · [Contact](#contact) · [GitHub profile](https://github.com/mikhailamcnamara-del)
 
@@ -49,7 +76,7 @@ A portfolio with a GitHub README and a static Next.js site. This repository uses
 
 ## Studio
 
-<a href="./public/studio/studio-portrait.webp"><img src="./public/studio/studio-portrait.webp" width="600" alt="Mikhaila holding a palette knife beside a large multicolored abstract painting in her studio"></a>
+<a href="./public/studio/studio-at-canvas.webp"><img src="./public/studio/studio-at-canvas.webp" width="600" alt="Mikhaila sitting on the studio floor and drawing on a large abstract canvas with copper stripes and deep teal forms"></a>
 
 <a href="#selected-artwork">
   <picture>
